@@ -16,7 +16,7 @@
 
 ## Layout, Navigation & Media
 - **Navigation:** **Thumb-friendly bottom navigation bar** (`3–5` top-level destinations max) on mobile (`390px`), adapting cleanly to a compact top bar or rail on tablet/desktop (`768px`–`1440px`).
-- **Touch Ergonomics:** Minimum `44x44px` tap targets, comfortable spacing between destructive and routine actions, and safe-area inset awareness (`env(safe-area-inset-bottom)`).
+- **Touch Ergonomics:** Minimum `44x44px` tap targets, comfortable spacing between destructive and routine actions, and safe-area bottom inset padding for notched devices.
 - **Primary Action First:** Surface the core daily action immediately (e.g., *Add entry*, *Start timer*) rather than burying it behind nested menus.
 
 ## High-Priority Verification & Traps to Avoid

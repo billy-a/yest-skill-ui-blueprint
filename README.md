@@ -25,7 +25,7 @@ Clone or download this repository into your agent's skills directory:
 
 | Agent | Workspace Path | Global Path |
 | --- | --- | --- |
-| **Antigravity (`agy`) / Universal** | `.agents/skills/yest-ui-blueprint/` | `~/.gemini/config/skills/yest-ui-blueprint/` |
+| **Antigravity (`agy`) / Universal** | `.agents/skills/yest-ui-blueprint/` | `~/.agents/skills/yest-ui-blueprint/` |
 | **Claude Code** | `.claude/skills/yest-ui-blueprint/` | `~/.claude/skills/yest-ui-blueprint/` |
 | **Cursor** | `.cursor/skills/yest-ui-blueprint/` | `~/.cursor/skills/yest-ui-blueprint/` |
 | **Other Agents** | Point your agent to `SKILL.md` | Paste or reference `SKILL.md` |

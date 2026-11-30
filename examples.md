@@ -56,7 +56,7 @@ Realistic walkthroughs showing how `yest-ui-blueprint` prevents generic AI slop 
 
 **With `yest-ui-blueprint` (`extend` mode):**
 1. **Inspects repo first:** Finds existing `DESIGN.md` and `tokens.css`.
-2. **Skips full onboarding:** Preserves the project's locked palette, typography, and Taste Dials without asking redundant branding questions.
+2. **Skips full onboarding:** Preserves the project's locked palette, typography, and Taste Dials by skipping redundant branding discovery.
 3. **Applies craft & modern web standards:**
    - Implements the drawer using native `<dialog>` (with keyboard `Escape` + focus management) and CSS Container Queries so invoice rows adapt cleanly inside narrow widths.
    - Reuses existing `--bg-surface`, `--border-subtle`, `--ink-muted`, and `--accent-primary` tokens exclusively.
