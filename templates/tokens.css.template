@@ -1,0 +1,126 @@
+/* ==========================================================================
+   [App Name] — Design Tokens
+   Generated via yest-ui-blueprint | Last Verified: [YYYY-MM-DD]
+   Color architecture: 60% Canvas / 30% Surface / 10% Primary Accent
+   Replace placeholder palette and font values with the locked DESIGN.md spec.
+   ========================================================================== */
+
+:root {
+  color-scheme: light dark;
+
+  /* Typography */
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: var(--font-sans);
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  /* Type Scale (~4:1 hero-to-body ratio on desktop) */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg: 1.125rem;     /* 18px */
+  --text-xl: 1.5rem;       /* 24px */
+  --text-2xl: 2.25rem;     /* 36px */
+  --text-hero: clamp(2.5rem, 5vw, 4rem); /* 40px -> 64px */
+
+  --tracking-tight: -0.02em;
+  --tracking-snug: -0.014em;
+  --leading-display: 1.05;
+  --leading-heading: 1.18;
+  --leading-body: 1.5;
+
+  /* 60-30-10 Semantic Color Tokens (Light Defaults) */
+  --bg-canvas: #f8f7f4;         /* 60% primary backdrop (avoid harsh #ffffff) */
+  --bg-surface: #efede8;        /* 30% cards, sidebars, elevated structure */
+  --bg-surface-hover: #e6e3dc;
+  --ink-primary: #181a1f;       /* High-contrast primary ink (avoid pure #000000) */
+  --ink-muted: #525760;
+  --border-subtle: #d8d5ce;
+  --border-strong: #b6b1a7;
+
+  /* 10% Accent Reserved for Primary CTAs & Active Focus */
+  --accent-primary: #1d4ed8;
+  --accent-primary-hover: #1e40af;
+  --accent-ink: #f8fafc;
+
+  /* Semantic Feedback States */
+  --status-success: #15803d;
+  --status-warn: #b45309;
+  --status-error: #b91c1c;
+  --focus-ring: 0 0 0 3px color-mix(in srgb, var(--accent-primary) 35%, transparent);
+
+  /* Layout, Spacing & Radii */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  --container-max: 75rem;       /* 1200px */
+  --gutter-inline: clamp(1rem, 3vw, 2rem);
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 1rem;
+  --radius-pill: 9999px;
+
+  /* Motion (INP-safe defaults) */
+  --duration-fast: 150ms;
+  --duration-base: 220ms;
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Adaptive Dark Mode (System Preference) */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg-canvas: #111317;
+    --bg-surface: #1a1d24;
+    --bg-surface-hover: #232731;
+    --ink-primary: #f1f3f5;
+    --ink-muted: #a0a7b4;
+    --border-subtle: #2a2f3a;
+    --border-strong: #3e4554;
+    --accent-primary: #60a5fa;
+    --accent-primary-hover: #93c5fd;
+    --accent-ink: #0b1120;
+    --status-success: #4ade80;
+    --status-warn: #fbbf24;
+    --status-error: #f87171;
+  }
+}
+
+/* Explicit Dark Override */
+:root[data-theme="dark"] {
+  --bg-canvas: #111317;
+  --bg-surface: #1a1d24;
+  --bg-surface-hover: #232731;
+  --ink-primary: #f1f3f5;
+  --ink-muted: #a0a7b4;
+  --border-subtle: #2a2f3a;
+  --border-strong: #3e4554;
+  --accent-primary: #60a5fa;
+  --accent-primary-hover: #93c5fd;
+  --accent-ink: #0b1120;
+  --status-success: #4ade80;
+  --status-warn: #fbbf24;
+  --status-error: #f87171;
+}
+
+/* Reduced Motion Respect */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

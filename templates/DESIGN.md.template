@@ -1,0 +1,98 @@
+# DESIGN.md — [App Name]
+
+> Single source of truth for visual direction, design tokens, component standards, and web platform policy in this repository. Coding agents should read this file before building or modifying any UI.
+
+- **Last Verified:** `[YYYY-MM-DD]`
+- **Archetype / Trade:** `[e.g., SaaS Dashboard / Software | Niche Researched: Veterinary Clinic Booking]`
+- **Primary Surface:** `[Web App | Marketing Site | Storefront | Mobile Web Utility]`
+- **Primary User Action:** `[e.g., Create and filter weekly expense reports]`
+
+---
+
+## 1. Art Direction & Taste Dials
+
+- **Direction Name:** `[e.g., Neurodiverse Soft-UI — Calm Clinical Clarity]`
+- **3-Word Mood:** `[e.g., Calm, Crisp, Grounded]`
+- **Taste Dials (1–10):**
+  - **Design Variance:** `[1–10]` *(1 = centered symmetry, 10 = bold editorial asymmetry)*
+  - **Motion Intensity:** `[1–10]` *(1 = crisp <200ms hover/focus, 10 = scroll/view choreography)*
+  - **Visual Density:** `[1–10]` *(1 = airy editorial spacing, 10 = compact data workspace)*
+- **Reference Anchors:** `[1–2 real URLs or product benchmarks + why they fit]`
+- **Explicit Anti-References:** `[What this app must NOT look like]`
+
+---
+
+## 2. Color System (60-30-10 Architecture)
+
+- **Theme Polarity:** `[Adaptive Light + Dark | Light Only | Dark Only]`
+- **Palette Direction:** `[e.g., Neurodiverse Soft-UI | Brand Hexes]`
+
+| Role | Share | Light Token | Dark Token | Usage |
+| --- | --- | --- | --- | --- |
+| Canvas / Ground | 60% | `--bg-canvas` (`[hex]`) | `--bg-canvas` (`[hex]`) | Page backdrop |
+| Structural Surface | 30% | `--bg-surface` (`[hex]`) | `--bg-surface` (`[hex]`) | Cards, sidebars, panels |
+| Primary Ink | — | `--ink-primary` (`[hex]`) | `--ink-primary` (`[hex]`) | Headings & primary body |
+| Muted Ink | — | `--ink-muted` (`[hex]`) | `--ink-muted` (`[hex]`) | Secondary labels & metadata |
+| Border / Hairline | — | `--border-subtle` (`[hex]`) | `--border-subtle` (`[hex]`) | Dividers, input outlines |
+| Primary Accent | 10% | `--accent-primary` (`[hex]`) | `--accent-primary` (`[hex]`) | Primary CTAs, active focus |
+| Semantic Status | — | `--status-success / --status-warn / --status-error` | Same tokens | Inline validation, banners |
+
+---
+
+## 3. Typography System
+
+- **Primary Family:** `[e.g., Geist | Inter (Display + Text) | Switzer | System UI]` *(License: OFL / Commercial / OS Native)*
+- **Secondary / Accent Family:** `[None (single-family) | Instrument Serif (display) | Geist Mono (metadata/numbers)]`
+- **Scale & Metrics:**
+  - **Hero / Display:** `[e.g., clamp(2.5rem, 5vw, 4rem)]`, weight `[400–500]`, tracking `[-0.02em]`, line-height `[1.05]`
+  - **Section Heading:** `[e.g., 1.75rem–2.25rem]`, weight `[500]`, tracking `[-0.015em]`, line-height `[1.15]`
+  - **Body Copy:** `[1rem / 16px]`, weight `400`, line-height `[1.45–1.55]`
+  - **Metadata / Numeric:** `[0.8125rem / 13px]`, `tabular-nums`, optional monospace accent
+
+---
+
+## 4. Layout, Navigation & Media Rules
+
+- **Navigation Pattern:** `[Desktop: fixed single-row header or collapsible sidebar | Mobile: sticky header + thumb-friendly bottom nav]`
+- **Hero / First-Screen Layout:** `[e.g., Split / Product / Editorial / Workspace Overview — fits cleanly above 1440x900 fold]`
+- **Grid Rhythm:** `[e.g., Asymmetric Bento / 12-column with equal outer margins, collapses cleanly at 1024px, 768px, 390px]`
+- **Media Policy:** `[e.g., Real HTML UI fragments + crisp SVGs | Real uncaptioned AVIF/WebP photos with expandable footer credits; WebGL: Disabled or Capped <= 4]`
+
+---
+
+## 5. Component & Interactive State Standards
+
+Every interactive screen or flow must support all **6 UI states**:
+- `default` — clear hierarchy, primary action visible
+- `loading` — layout-stable skeletons or non-blocking indicators (zero CLS jump)
+- `empty` — helpful explanation + direct next action
+- `error` — specific cause + inline recovery action (distinct from empty state)
+- `success` — clear confirmation without jarring layout shifts
+- `disabled / recovery` — legible disabled contrast + safe separation of destructive actions
+
+---
+
+## 6. Browser Support & Modern Web Policy
+
+- **Baseline Target:** `[Baseline Widely Available (default) | Baseline 2026+ | Custom]`
+- **Fallback Policy:** `[Use native <dialog>, Popover API, Container Queries, :has(), and light-dark(); gate Newly Available features like scroll-driven animations behind @supports with graceful static fallbacks]`
+- **Performance & Accessibility:** `[Honor prefers-reduced-motion; target WCAG AA contrast >= 4.5:1 body / 3:1 large UI; keep hover/click transitions <200ms to protect INP]`
+
+---
+
+## 7. Project Anti-Slop Guardrails
+
+- No purple-pink AI glow gradients or unrequested glassmorphism.
+- No identical 3-column icon-title-paragraph feature card rows.
+- No decorative eyebrows or non-sequential numbering (`001 · Features`).
+- No single accent-colored word tricks inside headlines.
+- No lorem ipsum, marketing fluff, or fake addresses/VAT IDs (use `.example` domains).
+- No captions beneath photographs (consolidate archive attributions into one expandable footer row).
+
+---
+
+## 8. Research & Decision Log
+
+| Date | Source / Benchmark | Key Takeaway Applied |
+| --- | --- | --- |
+| `[YYYY-MM-DD]` | `[Archetype / Live URL / Standard]` | `[Concrete layout, color, or UX decision adopted]` |
