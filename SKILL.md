@@ -34,11 +34,23 @@ Route the request to the right workflow mode:
 
 | Mode | When to Use | Discovery Behavior |
 | --- | --- | --- |
-| **`new-app`** | Brand-new app, site, or greenfield prototype with no design blueprint yet | Run full flow (Steps 2–7) to lock `DESIGN.md` + `tokens.css` first |
+| **`new-app`** | Brand-new app, site, or greenfield prototype with no UI or blueprint yet | Run full flow (Steps 2–7) to lock `DESIGN.md` + `tokens.css` first |
+| **`adopt`** | **Existing app/codebase that has UI code already, but NO `DESIGN.md` yet** | **Review the existing app first** (inspect pages, CSS/tokens, fonts, colors, states, anti-slop & Baseline gaps), summarize findings, and ask the user to pick **Codify As-Is**, **Codify & Polish**, or **Redesign** before modifying UI code |
 | **`redesign`** | User explicitly asks to overhaul an existing interface or replace its visual identity | Audit existing pain points, then run Steps 2–7 |
 | **`extend`** | Adding a new screen, flow, or component to a repo that already has `DESIGN.md` or established tokens | **Skip full onboarding.** Read and preserve existing tokens; apply Steps 5–7 |
 | **`polish`** | Improving spacing, typography, responsiveness, states, or visual craft without changing brand identity | Preserve existing brand palette/fonts; apply Steps 5–7 |
 | **`audit`** | Read-only design, accessibility, anti-slop, or modern-web review | Make no file edits; report prioritized findings with concrete fixes |
+
+### How `adopt` Mode Works (Existing App Without `DESIGN.md`)
+
+Most real-world repositories already have working pages and styles, yet lack a formal `DESIGN.md`. Never ignore existing code or silently overwrite its visual identity:
+
+1. **Inspect existing UI & styles:** Read the layout shell, global CSS/Tailwind config, typography imports, color variables/hardcoded hexes, primary screens, and component patterns.
+2. **Audit against craft & modern web baselines:** Check what works well today vs. concrete gaps (inconsistent colors/spacing, missing `loading`/`empty`/`error`/`disabled` states, contrast or mobile `390px` issues, anti-slop clichés, or outdated CSS/JS patterns).
+3. **Present a concise App UI Review + 3 clear paths** and wait for the user to choose:
+   - **Path A — Codify As-Is:** Keep the current look and extract it into `DESIGN.md` + `tokens.css`, fixing only broken contrast or duplicate token drift.
+   - **Path B — Codify & Polish:** Preserve the core brand feel, lock `DESIGN.md` + `tokens.css`, and upgrade craft (anti-slop cleanup, all 6 UI states, responsive `390px`–`1440px` polish, and Baseline HTML/CSS).
+   - **Path C — Redesign:** Keep the functional scope, run Step 2 (archetype/research) + Step 3 (5-question discovery), and generate a fresh `DESIGN.md` + `tokens.css`.
 
 If the user already supplied a complete, explicit design brief (brand hex codes, fonts, layout, references), skip redundant questions, confirm any missing defaults (such as dark mode or browser policy), and proceed to Step 4.
 

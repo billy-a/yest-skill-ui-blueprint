@@ -7,7 +7,7 @@ Keep your coding agent up to date with human-grade UI/UX craft and modern web st
 - **Stops AI slop at the root:** Replaces vague prompts ("clean", "modern") with structured 5-question discovery, measurable 1–10 Taste Dials (*Design Variance*, *Motion Intensity*, *Visual Density*), and an explicit Anti-Slop Blacklist.
 - **Research-first when no template fits:** Ships with 6 curated app archetypes (SaaS dashboard, marketing landing, e-commerce, editorial/portfolio, mobile utility, local service/place). If an app falls outside those archetypes—or you want recommendations—the agent researches real-world benchmarks first and proposes 2–3 named directions with trade-offs.
 - **Generates a durable per-app blueprint:** Outputs a tailored `DESIGN.md` (with `last_verified` date and Browser Support Policy) and `tokens.css` (60-30-10 semantic colors, 4:1 typography scale, adaptive light/dark, `prefers-reduced-motion`).
-- **Preserves existing design systems:** Automatically routes to `extend`, `polish`, or `audit` mode when a repo already has `DESIGN.md` or tokens—never overwrites established branding on targeted edits.
+- **Preserves or adopts existing design systems:** Automatically routes to `adopt` (reviews existing UI without `DESIGN.md` and offers *Codify As-Is*, *Codify & Polish*, or *Redesign*), `extend`, `polish`, or `audit`—never overwrites established branding on targeted edits.
 - **Modern Baseline web guardrails:** Steers agents toward native `<dialog>`, Popover API, `<details>`, Container Queries, `:has()`, `AVIF`/`WebP`, and INP-safe motion instead of outdated JS workarounds. Works cleanly alongside [`GoogleChrome/modern-web-guidance`](https://github.com/GoogleChrome/modern-web-guidance).
 - **Portable across AI coding agents:** Zero runtime dependencies; follows the open `SKILL.md` Agent Skills standard for Antigravity, Claude Code, Cursor, Codex, Windsurf, OpenCode, and more.
 
@@ -43,7 +43,7 @@ Ask your agent to apply the skill when starting, redesigning, extending, or audi
 
 ## How the Workflow Runs
 
-1. **Inspect & Route:** Detects existing `DESIGN.md` / tokens and selects `new-app`, `redesign`, `extend`, `polish`, or `audit`.
+1. **Inspect & Route:** Detects existing `DESIGN.md` / tokens and selects `new-app`, `adopt`, `redesign`, `extend`, `polish`, or `audit`.
 2. **Match or Research:** Loads the matching file in `references/archetypes/`, or researches live benchmarks when the domain is unlisted.
 3. **Ask & Lock:** Runs 5 concise discovery questions (with named recommendations), then generates `DESIGN.md` + `tokens.css`.
 4. **Build, Lint & Verify:** Applies 60-30-10 colors, typographic discipline, all 6 UI states, Baseline web standards, Anti-Slop Blacklist checks, multi-viewport checks (`1440px`, `1024px`, `768px`, `390px`), and honest handoff disclosure.
