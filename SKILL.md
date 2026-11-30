@@ -115,6 +115,10 @@ Once the user confirms their direction, generate two reusable project files (ada
 
 Keep `DESIGN.md` concise and actionable so every future coding session in that repo can read it first and stay visually consistent.
 
+### Preview-First Checkpoint (Before Full App Rollout)
+
+For `new-app` and `redesign` builds with multiple pages or screens, **do not rewrite the entire app in one blind pass**. After generating `DESIGN.md` and `tokens.css`, build and preview **one primary screen** (or a lightweight visual style preview showing the locked palette, typography, hero/header, card/form rhythm, and key states) first. Pause for the user to inspect and approve—or tweak—the look before rolling the blueprint out across all remaining screens.
+
 ---
 
 ## Step 5: Build with Craft & Modern Web Guardrails
@@ -156,8 +160,9 @@ If browser inspection is not available in the current environment, **never claim
 
 Close every blueprint or UI delivery with a brief **`### UI Blueprint Summary`** section covering:
 
-- **Mode & Archetype:** Which mode ran (`new-app`, `extend`, `polish`, `audit`) and whether a bundled archetype or live research shaped the direction.
+- **Mode & Archetype:** Which mode ran (`new-app`, `adopt`, `redesign`, `extend`, `polish`, `audit`) and whether a bundled archetype or live research shaped the direction.
 - **Blueprint & References Used:** Paths created/updated (`DESIGN.md`, `tokens.css`) and which reference guides or live benchmarks informed key decisions.
-- **Verification Status:** What passed (anti-slop lint, responsive/state checks, contrast/modern-web compliance) and any visual checks skipped due to tooling limits.
+- **Companion Skills Used:** Name any companion skill actually read and applied in this session (such as `yest-humanizer` or `modern-web-guidance`), or write `none`.
+- **Verification Status:** What passed (anti-slop lint, preview sign-off, responsive/state checks, contrast/modern-web compliance) and any visual checks skipped due to tooling limits.
 
 See [`examples.md`](./examples.md) for realistic end-to-end walkthroughs across new apps, researched niches, and existing codebases.
