@@ -82,7 +82,9 @@ If the app belongs to a niche not covered above, blends multiple categories, or 
 
 ## Step 3: Ask-First Discovery (5 Diagnostic Questions)
 
-For `new-app` and `redesign` modes without a locked brief, pause before generating layout code and ask a concise, structured set of 5 questions (bundled with your 2–3 recommended directions when helpful):
+For `new-app` and `redesign` modes without a locked brief, pause before generating layout code and ask a concise, structured set of 5 questions (bundled with your 2–3 recommended directions when helpful).
+
+**Write questions like a human designer talking to a client:** Match the user's language, keep each option short and plain, and describe what an option *looks and feels like* instead of dumping dense CSS jargon or em-dash-heavy labels (e.g., say *"Warm paper background with deep green buttons"* instead of *"Quiet Ledger — Adaptive Dual-Mode (Anti-Digital Warmth): warm linen canvas, tonal stone surfaces..."*). Keep technical CSS tokens and Taste Dial numbers internal to `DESIGN.md` unless the user wants to tune them directly.
 
 1. **Product Surface, Stack & Primary Action:** What are we building, who uses it, what frontend stack/styling setup is used (e.g., plain HTML/CSS, React/Next.js + Tailwind `@theme`, Vue), and what is the single most important user action?
 2. **Taste Dials (1–10):** Ask the user to set—or accept your recommended sector defaults for—three measurable dials:
@@ -131,6 +133,7 @@ Enforce these universal craft rules on every implementation:
 3. **Sector-Appropriate Media:** Use real photography (uncaptioned, credits grouped into one expandable footer row if needed) for physical places, hospitality, and local services—with **zero WebGL/3D**. For software/SaaS, use real HTML UI fragments, clean diagrams, and real SVG icons instead of fake generic illustrations.
 4. **Complete 6 UI States:** Implement and verify `default`, `loading`, `empty`, `error`, `success`, and `disabled/recovery` states on every interactive flow—never ship happy-path-only screens.
 5. **Modern Baseline Web First:** Prefer native `<dialog>`, Popover API, Container Queries, `:has()`, `light-dark()`, responsive `AVIF`/`WebP`, and CSS transitions over heavy JS polyfills. Respect `prefers-reduced-motion` and protect Core Web Vitals (especially INP and CLS).
+6. **Human, Plain UI Copy:** Write headlines, button labels, empty states, error messages, and discovery questions in plain everyday words (avoid em dashes, stiff AI phrasing, *"Not just X, but Y"* slogans, and dramatic closers). If `yest-humanizer` (`billy-a/yest-skill-humanizer`) is installed, pair with it for natural English or Bahasa Indonesia UI copy.
 
 ---
 
