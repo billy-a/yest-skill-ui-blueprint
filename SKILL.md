@@ -87,10 +87,7 @@ For `new-app` and `redesign` modes without a locked brief, pause before generati
 **Write questions like a human designer talking to a client:** Match the user's language, keep each option short and plain, and describe what an option *looks and feels like* instead of dumping dense CSS jargon or em-dash-heavy labels (e.g., say *"Warm paper background with deep green buttons"* instead of *"Quiet Ledger — Adaptive Dual-Mode (Anti-Digital Warmth): warm linen canvas, tonal stone surfaces..."*). Keep technical CSS tokens and Taste Dial numbers internal to `DESIGN.md` unless the user wants to tune them directly.
 
 1. **Product Surface, Stack & Primary Action:** What are we building, who uses it, what frontend stack/styling setup is used (e.g., plain HTML/CSS, React/Next.js + Tailwind `@theme`, Vue), and what is the single most important user action?
-2. **Taste Dials (1–10):** Ask the user to set—or accept your recommended sector defaults for—three measurable dials:
-   - **Design Variance** (`1` = calm centered symmetry → `10` = bold editorial asymmetry)
-   - **Motion Intensity** (`1` = crisp `<200ms` hover/focus only → `10` = choreographed scroll/view transitions)
-   - **Visual Density** (`1` = airy editorial whitespace → `10` = compact operational workspace)
+2. **Rough Feel (Plain Words First):** Ask whether they want the layout calm and structured or bold and editorial, airy or compact, and quiet or animated. Keep exact numeric calibration until after they see the first preview (unless they already know exact numbers they want).
 3. **Color Direction & Theme Polarity:** Light mode, dark mode, or Adaptive Dual-Mode? Present 2–3 named directions from [`references/color-directions.md`](./references/color-directions.md) (e.g., *Anti-Digital Warmth*, *Neurodiverse Soft-UI*, *Quiet Luxury*, *Eco-Futurism*, *Bioluminescent Depth*, *Dopamine High-Contrast*)—or ask for existing brand hex codes.
 4. **Typography & Licensing:** Does the project own licensed brand fonts, or should it use high-craft open-source alternatives from [`references/typography.md`](./references/typography.md) (e.g., *Inter Display/Text*, *Geist + Geist Mono*, *Instrument Serif*, *Switzer*, or native system fonts)?
 5. **References, Constraints & Browser Policy:** Any 1–2 live product URLs whose clarity or rhythm you admire, anything you explicitly want to avoid, plus target browser support (default: **Baseline Widely Available**, with progressive fallbacks for Newly Available CSS features).
@@ -115,9 +112,19 @@ Once the user confirms their direction, generate two reusable project files (ada
 
 Keep `DESIGN.md` concise and actionable so every future coding session in that repo can read it first and stay visually consistent.
 
-### Preview-First Checkpoint (Before Full App Rollout)
+### Preview-First Checkpoint & Post-Preview Taste Dials Calibration
 
-For `new-app` and `redesign` builds with multiple pages or screens, **do not rewrite the entire app in one blind pass**. After generating `DESIGN.md` and `tokens.css`, build and preview **one primary screen** (or a lightweight visual style preview showing the locked palette, typography, hero/header, card/form rhythm, and key states) first. Pause for the user to inspect and approve—or tweak—the look before rolling the blueprint out across all remaining screens.
+For `new-app` and `redesign` builds with multiple pages or screens, **do not rewrite the entire app in one blind pass**:
+
+1. **Build 1 flagship preview first:** After generating initial `DESIGN.md` and `tokens.css` using sensible archetype defaults, render **one primary screen** (or a lightweight style specimen showing the palette, typography, header, card/form rhythm, and key states).
+2. **Offer detailed Taste Dials calibration after the preview:** Read [`references/taste-dials.md`](./references/taste-dials.md) and invite the user to fine-tune the preview across **6 concrete 1–10 dials** in plain language (or via a small removable live slider drawer inside a standalone preview):
+   - **Layout Symmetry vs. Asymmetry** (`1–10`)
+   - **Spacing & Data Density** (`1–10`)
+   - **Motion & Tactile Feel** (`1–10`)
+   - **Border & Contrast Crispness** (`1–10`)
+   - **Corner & Surface Geometry** (`1–10`)
+   - **Typographic Personality** (`1–10`)
+3. **Lock & roll out:** Once the user approves (or tweaks) the preview and dials, update `DESIGN.md` and `tokens.css` with the locked values, remove any temporary preview calibrator, and roll the blueprint out across all remaining screens.
 
 ---
 

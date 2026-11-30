@@ -13,10 +13,13 @@
 
 - **Direction Name:** `[e.g., Neurodiverse Soft-UI — Calm Clinical Clarity]`
 - **3-Word Mood:** `[e.g., Calm, Crisp, Grounded]`
-- **Taste Dials (1–10):**
-  - **Design Variance:** `[1–10]` *(1 = centered symmetry, 10 = bold editorial asymmetry)*
-  - **Motion Intensity:** `[1–10]` *(1 = crisp <200ms hover/focus, 10 = scroll/view choreography)*
-  - **Visual Density:** `[1–10]` *(1 = airy editorial spacing, 10 = compact data workspace)*
+- **Taste Dials (1–10, calibrated after preview):**
+  - **Layout Symmetry vs. Asymmetry:** `[1–10]` *(1 = centered balanced grid, 10 = bold editorial asymmetry)*
+  - **Spacing & Data Density:** `[1–10]` *(1 = airy editorial whitespace, 10 = compact data workspace)*
+  - **Motion & Tactile Feel:** `[1–10]` *(1 = instant hover/focus only, 10 = expressive scroll/view choreography)*
+  - **Border & Contrast Crispness:** `[1–10]` *(1 = soft tonal layering, 10 = sharp high-contrast hairlines)*
+  - **Corner & Surface Geometry:** `[1–10]` *(1 = sharp 2–4px corners, 10 = soft 16–20px pills & cards)*
+  - **Typographic Personality:** `[1–10]` *(1 = quiet neutral sans, 10 = expressive high-contrast editorial display)*
 - **Reference Anchors:** `[1–2 real URLs or product benchmarks + why they fit]`
 - **Explicit Anti-References:** `[What this app must NOT look like]`
 

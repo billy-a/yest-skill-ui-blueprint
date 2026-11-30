@@ -48,7 +48,7 @@ Use plain prompts when starting, redesigning, extending, or auditing a web UI:
 
 1. Inspect and route. Checks for an existing `DESIGN.md` or tokens and picks `new-app`, `adopt`, `redesign`, `extend`, `polish`, or `audit`.
 2. Match or research. Loads the matching file in `references/archetypes/`, or researches real benchmarks when the app falls outside built-in templates.
-3. Ask in plain words and lock the blueprint. Runs 5 short discovery questions, writes `DESIGN.md` and `tokens.css`, and builds a quick preview of one primary screen for sign-off before rolling out across a full app.
+3. Ask in plain words, preview one screen, and calibrate Taste Dials. Runs 5 short discovery questions, writes initial `DESIGN.md` and `tokens.css`, shows one primary screen preview, and lets you fine-tune 6 detailed 1–10 Taste Dials (layout asymmetry, density, motion, border crispness, corner geometry, and typographic personality) before rolling out across the whole app.
 4. Build, lint, and verify. Applies 60-30-10 color balance, clean typography, all 6 UI states, Baseline web standards, Anti-Slop Blacklist checks, multi-viewport checks (`1440px`, `1024px`, `768px`, `390px`), and an honest handoff summary.
 
 See [`examples.md`](./examples.md) for three complete walkthroughs.
@@ -71,6 +71,7 @@ yest-skill-ui-blueprint/
 │   │   └── local-service-place.md
 │   ├── typography.md                  # Data-backed type scales, tracking, and free alternatives
 │   ├── color-directions.md            # 60-30-10 color structure and 7 named palettes
+│   ├── taste-dials.md                 # 6 detailed 1–10 post-preview calibration dials and CSS mappings
 │   ├── component-specs.md             # Layouts, 11 hero types, 6 UI states, motion, and media rules
 │   ├── anti-slop-blacklist.md         # Banned AI clichés, plain copy rules, and lint checklist
 │   └── modern-web-standards.md        # Baseline HTML/CSS/JS guardrails and fallback policy
