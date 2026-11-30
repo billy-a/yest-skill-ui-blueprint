@@ -4,10 +4,8 @@
 - **Trade / Surface:** Physical Product / D2C Commerce · Storefront & Checkout Flow
 - **Typical Products:** Brand storefronts, multi-SKU catalogs, product configurators, digital goods shops, boutique retail.
 
-## Recommended Taste Dial Starting Ranges
-- **Design Variance:** `4–7` (editorial hero storytelling paired with predictable, high-trust catalog and checkout grids)
-- **Motion Intensity:** `2–5` (smooth contained `1.02–1.03` product photo zoom, crisp add-to-cart feedback, fast drawer/dialog transitions)
-- **Visual Density:** `4–6` (airy product presentation on landing/PDP; clear compact specs on filters, variants, and cart summary)
+## Default 6 Taste Dials (Calibrate After Preview)
+`Layout 4–7` (editorial hero + predictable catalog grid) · `Density 4–6` (airy PDP, compact cart/filters) · `Motion 2–5` (smooth `1.02` photo zoom + fast drawers) · `Borders 3–6` (clean framing) · `Corners 3–6` (refined modern) · `Typography 5–8` (editorial display + `tabular-nums` pricing)
 
 ## Named Starting Directions (Offer 2–3 During Discovery)
 1. **Quiet Luxury Editorial:** `Instrument Serif` + `Inter` (or `Switzer`), warm taupe/off-white ground, muted charcoal surfaces, restrained burgundy or deep navy CTA.

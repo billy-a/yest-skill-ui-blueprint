@@ -1,64 +1,54 @@
 # Examples — Yest UI Blueprint
 
-Realistic walkthroughs showing how `yest-ui-blueprint` prevents generic AI slop across three common scenarios: a matched archetype, a niche app requiring live research first, and an existing codebase with locked design tokens.
+Concise walkthroughs showing how `yest-ui-blueprint` behaves across four real scenarios: a matched archetype, an unlisted niche, an existing app without `DESIGN.md` (`adopt`), and an existing repo with locked tokens (`extend`).
 
 ---
 
-## Example 1 — New App (Matched Archetype: B2B Usage & Billing Dashboard)
+## Example 1. New App (Matched Archetype: B2B Usage & Billing Dashboard)
 
-**User prompt:**
-> "Build a modern, clean billing and API usage dashboard for our SaaS app."
+**User prompt:** `"Build a billing and API usage dashboard for our SaaS app."`
 
-**Without `yest-ui-blueprint` (typical default output):**
-- Jumps straight into JSX with a purple-pink gradient header, three identical KPI cards, unstyled default `Inter`, hardcoded hex colors, happy-path data only, and a *Cancel subscription* button placed right beside *Update card*.
+**Without skill:** Jumps straight into purple-gradient JSX, 3 identical KPI cards, hardcoded hexes, happy-path data only, and *Cancel subscription* sitting next to *Update card*.
 
-**With `yest-ui-blueprint` (`new-app` mode → `references/archetypes/saas-dashboard.md`):**
-1. **Inspects repo:** Confirms no `DESIGN.md` or `:root` token file exists yet.
-2. **Asks the 5 discovery questions + proposes 2–3 named directions:**
-   - *Option A — Developer Precision (Adaptive Dual-Mode):* `Geist` + `Geist Mono` (`tabular-nums`), stepped neutral slate surfaces, cobalt `10%` accent, Taste Dials `Variance 3 / Motion 2 / Density 7`.
-   - *Option B — Neurodiverse Soft-UI:* `Inter` (Display + Text), warm low-glare off-white ground, deep navy primary controls, Taste Dials `Variance 2 / Motion 1 / Density 6`.
-3. **Locks `DESIGN.md` + `tokens.css`** once the user picks Option A (Adaptive Light + Dark, Baseline Widely Available browser policy).
-4. **Implements & verifies:**
-   - Uses semantic CSS tokens (`--bg-canvas`, `--bg-surface`, `--accent-primary`), native `<dialog>` for destructive cancellation confirmation separated from routine card updates, and all 6 UI states (`default`, `loading`, `empty`, `error`, `success`, `disabled/recovery`).
-   - Checks `1440px`, `1024px`, `768px`, and `390px` viewports so long invoice IDs and currency totals never clip, then closes with an honest `### UI Blueprint Summary`.
+**With `yest-ui-blueprint` (`new-app` → `references/archetypes/saas-dashboard.md`):**
+1. **Inspects repo:** Confirms no `DESIGN.md` or tokens exist.
+2. **Asks 5 plain-language questions (no jargon or numeric dials upfront):** Offers 2–3 clear visual options (e.g., *crisp light/dark slate with blue main buttons* vs. *warm low-glare paper with deep navy controls*), asks stack, font preference, and browser policy.
+3. **Builds 1 flagship preview first:** Generates initial `DESIGN.md` + `tokens.css`, renders the main Overview screen, then invites tweaks on the **6 post-preview Taste Dials** (Layout, Density, Motion, Borders, Corners, Typography) before building the rest.
+4. **Builds & verifies:** Separates *Cancel subscription* into a native `<dialog>`, covers all 6 UI states, checks `1440px`–`390px`, and closes with an honest `### UI Blueprint Summary` (including `Companion Skills Used`).
 
 ---
 
-## Example 2 — Niche App Without a Direct Archetype (Research-First Fallback)
+## Example 2. Niche App Without Built-In Archetype (Research-First)
 
-**User prompt:**
-> "I want to build a web app for an independent podcast network with live show schedules, episode transcripts, and a listener membership club. I'm not sure what design direction fits best."
+**User prompt:** `"I'm building a web app for an independent podcast network with live schedules, episode transcripts, and a listener club. Suggest a visual direction."`
 
-**Without `yest-ui-blueprint` (typical default output):**
-- Guesses a generic dark Spotify clone with neon glow cards, random placeholder copy, and no consistent reading typography for long transcripts.
-
-**With `yest-ui-blueprint` (`new-app` mode → Research-First Gate):**
-1. **Detects multi-category niche:** Combines editorial reading (transcripts), time-based scheduling, and persistent audio utility—no single bundled archetype covers all three alone.
-2. **Researches first & summarizes findings (before proposing layouts):**
-   - Long-form transcripts require comfortable `60–72ch` reading measure and low-glare contrast.
-   - Persistent audio playback needs a fixed bottom bar on mobile (`390px`) that does not collide with main navigation or cover primary CTAs.
-   - Editorial show art should carry visual personality without adding captions underneath every cover image.
-3. **Proposes 3 named directions with trade-offs:**
-   - *Option A — Warm Editorial Studio (`Anti-Digital Warmth`):* Aged cream canvas, `Instrument Serif` + `Inter` + `DM Mono` timestamps, strong reading focus.
-   - *Option B — Broadcast Newsroom (`Swiss Neutral`, Adaptive Dual-Mode):* Crisp hairline schedule grid, `Switzer` + `IBM Plex Mono`, fast scannability across live slots.
-   - *Option C — Night Radio (`Quiet Luxury` Dark):* Charcoal canvas, muted gold live indicator, calm late-night listening atmosphere.
-4. **Generates tailored `DESIGN.md` + `tokens.css`** after user selection, documenting the research date, audio-player spacing tokens, and Baseline progressive fallbacks (`@supports` around view transitions).
+**With `yest-ui-blueprint` (`new-app` → Research-First Gate):**
+1. **Flags hybrid niche:** Combines long-form reading (transcripts), time schedules, and a persistent audio player.
+2. **Researches before proposing:** Checks current domain benchmarks (honestly noting whether live web lookup or offline domain analysis ran) and summarizes 3–4 concrete takeaways (readable `60–72ch` transcript width, non-colliding mobile audio bar, uncaptioned show art).
+3. **Offers 3 plain-language directions with trade-offs:** Warm paper editorial vs. crisp broadcast grid vs. calm dark night-radio look.
+4. **Previews 1 screen → calibrates 6 Taste Dials → rolls out** with `DESIGN.md` + `tokens.css` and progressive `@supports` fallbacks.
 
 ---
 
-## Example 3 — Existing Codebase (`extend` Mode: Preserving Locked Tokens)
+## Example 3. Existing App Without `DESIGN.md` (`adopt` Mode)
 
-**User prompt:**
-> "Add an invoice history drawer to our existing billing page so users can filter by year and download receipts."
+**User prompt:** `"Review this personal finance app's UI and help me set up a design blueprint."`
 
-**Without `yest-ui-blueprint` (typical default output):**
-- Introduces a new font weight, invents ad-hoc Tailwind/hex colors that clash with the existing theme, builds a custom JS modal overlay without focus management, and skips the empty/error states when no invoices exist for a selected year.
+**With `yest-ui-blueprint` (`adopt` mode):**
+1. **Reviews the existing app first:** Reads HTML/CSS/views; notes strong existing brand colors to keep alongside real gaps (hardcoded hexes, one-click destructive *Clear All* without confirmation, tiny mobile nav links, missing `prefers-reduced-motion`).
+2. **Presents 3 paths before editing code:**
+   - **Path A (Codify As-Is):** Extract current look into `DESIGN.md` + `tokens.css` only.
+   - **Path B (Codify & Polish):** Keep existing colors/feel, lock `DESIGN.md` + `tokens.css`, add native `<dialog>` confirmation, inline error recovery, and a `44px` mobile bottom nav.
+   - **Path C (Redesign):** Start fresh via research, plain discovery, and a 1-screen preview.
+3. **Executes chosen path cleanly:** If the user picks *Path B, Light Only*, removes unused dark-mode blocks from `tokens.css`, verifies all 4 viewports, and reports exact checks run.
+
+---
+
+## Example 4. Existing Repo With `DESIGN.md` (`extend` Mode)
+
+**User prompt:** `"Add an invoice history drawer to our billing page so users can filter by year and download receipts."`
 
 **With `yest-ui-blueprint` (`extend` mode):**
-1. **Inspects repo first:** Finds existing `DESIGN.md` and `tokens.css`.
-2. **Skips full onboarding:** Preserves the project's locked palette, typography, and Taste Dials by skipping redundant branding discovery.
-3. **Applies craft & modern web standards:**
-   - Implements the drawer using native `<dialog>` (with keyboard `Escape` + focus management) and CSS Container Queries so invoice rows adapt cleanly inside narrow widths.
-   - Reuses existing `--bg-surface`, `--border-subtle`, `--ink-muted`, and `--accent-primary` tokens exclusively.
-   - Builds all 6 states: default list with `tabular-nums`, loading skeletons, empty state (*"No invoices for [Year]"* + reset filter button), network error state with inline retry, download success feedback, and disabled export button while fetching.
-4. **Discloses verification honestly:** Lists anti-slop lint results, token compliance, and whether live multi-viewport browser inspection ran in the current session.
+1. **Detects `DESIGN.md` and `tokens.css`:** Skips full discovery and preserves all locked tokens, fonts, and Taste Dials.
+2. **Builds with modern Baseline standards:** Uses native `<dialog>`, CSS Container Queries (`@container`), existing semantic CSS variables only, and all 6 UI states (`default`, `loading`, `empty`, `error`, `success`, `disabled`).
+3. **Closes with honest disclosure:** Reports anti-slop lint results, `Companion Skills Used`, and whether live browser inspection ran.

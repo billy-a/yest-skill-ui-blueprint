@@ -4,10 +4,8 @@
 - **Trade / Surface:** Editorial / Creative Studio / Personal Portfolio · Showcase & Reading Site
 - **Typical Products:** Engineer or designer portfolios, studio sites, interactive case studies, digital magazines, documentation essays.
 
-## Recommended Taste Dial Starting Ranges
-- **Design Variance:** `6–9` (confident typographic scale, asymmetric grids, disciplined whitespace)
-- **Motion Intensity:** `2–5` (restrained hover underlines, smooth image frame zoom, optional View Transitions with reduced-motion fallback)
-- **Visual Density:** `1–4` (generous margins and deliberate reading measure `60–72ch`)
+## Default 6 Taste Dials (Calibrate After Preview)
+`Layout 6–9` (confident asymmetric grid) · `Density 1–4` (generous whitespace, `60–72ch`) · `Motion 2–5` (restrained underlines & View Transitions) · `Borders 4–8` (crisp Swiss hairlines or soft paper) · `Corners 1–4` (sharp architectural `0–6px`) · `Typography 7–10` (expressive `4:1` display + mono metadata)
 
 ## Named Starting Directions (Offer 2–3 During Discovery)
 1. **Swiss Modernist Index:** Single-family `Inter` (Display + Text) or `Switzer` + `IBM Plex Mono` metadata (`Est. 2026`, project tags), crisp hairline grid dividers, off-white or charcoal canvas.

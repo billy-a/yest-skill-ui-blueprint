@@ -86,45 +86,30 @@ For `new-app` and `redesign` modes without a locked brief, pause before generati
 
 **Write questions like a human designer talking to a client:** Match the user's language, keep each option short and plain, and describe what an option *looks and feels like* instead of dumping dense CSS jargon or em-dash-heavy labels (e.g., say *"Warm paper background with deep green buttons"* instead of *"Quiet Ledger — Adaptive Dual-Mode (Anti-Digital Warmth): warm linen canvas, tonal stone surfaces..."*). Keep technical CSS tokens and Taste Dial numbers internal to `DESIGN.md` unless the user wants to tune them directly.
 
-1. **Product Surface, Stack & Primary Action:** What are we building, who uses it, what frontend stack/styling setup is used (e.g., plain HTML/CSS, React/Next.js + Tailwind `@theme`, Vue), and what is the single most important user action?
-2. **Rough Feel (Plain Words First):** Ask whether they want the layout calm and structured or bold and editorial, airy or compact, and quiet or animated. Keep exact numeric calibration until after they see the first preview (unless they already know exact numbers they want).
-3. **Color Direction & Theme Polarity:** Light mode, dark mode, or Adaptive Dual-Mode? Present 2–3 named directions from [`references/color-directions.md`](./references/color-directions.md) (e.g., *Anti-Digital Warmth*, *Neurodiverse Soft-UI*, *Quiet Luxury*, *Eco-Futurism*, *Bioluminescent Depth*, *Dopamine High-Contrast*)—or ask for existing brand hex codes.
-4. **Typography & Licensing:** Does the project own licensed brand fonts, or should it use high-craft open-source alternatives from [`references/typography.md`](./references/typography.md) (e.g., *Inter Display/Text*, *Geist + Geist Mono*, *Instrument Serif*, *Switzer*, or native system fonts)?
-5. **References, Constraints & Browser Policy:** Any 1–2 live product URLs whose clarity or rhythm you admire, anything you explicitly want to avoid, plus target browser support (default: **Baseline Widely Available**, with progressive fallbacks for Newly Available CSS features).
+1. **Product Surface, Stack & Primary Action:** What are we building, who uses it, what stack/styling setup is used, and what is the single main user action?
+2. **Rough Feel (Plain Words First):** Ask whether they want it calm and structured or bold and editorial, airy or compact, and quiet or animated. Save exact numeric dials until after the first preview (unless they already know exact numbers).
+3. **Color Mood & Light/Dark:** Light only, dark only, or adaptive light + dark? Translate 2–3 fitting options from [`references/color-directions.md`](./references/color-directions.md) into plain visual descriptions (e.g., *"warm paper with dark green buttons"*) instead of internal style jargon, or ask for brand hex codes.
+4. **Typography & Licensing:** Do they own brand fonts, or prefer a clean free option (modern sans, editorial serif + sans, or fast OS native fonts for offline/zero-latency apps)? Keep exact font/CSS specs from [`references/typography.md`](./references/typography.md) inside `DESIGN.md`.
+5. **References, Constraints & Browser Policy:** Any 1–2 sites they like or want to avoid, plus browser target (default: **Baseline Widely Available**, with progressive fallbacks for newer CSS).
 
 Wait for the user's confirmation before generating the blueprint or writing UI code.
 
 ---
 
-## Step 4: Lock & Generate the Per-App Design Blueprint
+## Step 4: Lock Blueprint, Preview One Screen & Calibrate
 
-Once the user confirms their direction, generate two reusable project files (adapting file paths and token syntax to the project's stack, such as vanilla CSS, Tailwind CSS `@theme`, or CSS Modules):
+Once the user confirms, generate two files adapted to the project's stack (vanilla CSS, Tailwind `@theme`, or CSS Modules):
 
-1. **`DESIGN.md`** — Copy and complete [`templates/DESIGN.md.template`](./templates/DESIGN.md.template). Include:
-   - Locked brief, business trade, Taste Dials, and `last_verified` date
-   - Browser Support & Fallback Policy
-   - 60-30-10 color architecture (semantic tokens for light/dark)
-   - Typography system (headline-to-body ratio, weights, tracking, line-height, mono metadata usage)
-   - Navigation, hero layout choice, grid rhythm, and media rules
-   - Required 6 UI states and project-specific anti-slop guardrails
-   - Short Research & Reference Log (URLs or baselines consulted)
-2. **`tokens.css`** (or stack equivalent) — Copy and customize [`templates/tokens.css.template`](./templates/tokens.css.template) with contrast-checked values, typography scale, spacing, radii, shadows, and `prefers-reduced-motion` tokens.
+1. **`DESIGN.md`** from [`templates/DESIGN.md.template`](./templates/DESIGN.md.template) — locked brief, Taste Dials, `last_verified` date, browser policy, 60-30-10 tokens, typography, layout/media rules, 6 UI states, anti-slop guardrails, and short research log.
+2. **`tokens.css`** (or stack equivalent) from [`templates/tokens.css.template`](./templates/tokens.css.template) — contrast-checked tokens and `prefers-reduced-motion`. If the user chose **Light Only** or **Dark Only**, delete unused theme blocks cleanly (`color-scheme: light` or `dark`); for offline/zero-latency apps, use native system font stacks with zero external font requests.
 
-Keep `DESIGN.md` concise and actionable so every future coding session in that repo can read it first and stay visually consistent.
+### Preview-First Checkpoint & 6 Post-Preview Taste Dials
 
-### Preview-First Checkpoint & Post-Preview Taste Dials Calibration
+For `new-app` and `redesign` builds with multiple screens, **never rewrite the whole app in one blind pass**:
 
-For `new-app` and `redesign` builds with multiple pages or screens, **do not rewrite the entire app in one blind pass**:
-
-1. **Build 1 flagship preview first:** After generating initial `DESIGN.md` and `tokens.css` using sensible archetype defaults, render **one primary screen** (or a lightweight style specimen showing the palette, typography, header, card/form rhythm, and key states).
-2. **Offer detailed Taste Dials calibration after the preview:** Read [`references/taste-dials.md`](./references/taste-dials.md) and invite the user to fine-tune the preview across **6 concrete 1–10 dials** in plain language (or via a small removable live slider drawer inside a standalone preview):
-   - **Layout Symmetry vs. Asymmetry** (`1–10`)
-   - **Spacing & Data Density** (`1–10`)
-   - **Motion & Tactile Feel** (`1–10`)
-   - **Border & Contrast Crispness** (`1–10`)
-   - **Corner & Surface Geometry** (`1–10`)
-   - **Typographic Personality** (`1–10`)
-3. **Lock & roll out:** Once the user approves (or tweaks) the preview and dials, update `DESIGN.md` and `tokens.css` with the locked values, remove any temporary preview calibrator, and roll the blueprint out across all remaining screens.
+1. **Preview 1 flagship screen first:** Render one primary screen (for greenfield/static builds, a standalone preview HTML or main route; for existing multi-page apps, restyle the primary screen first without touching secondary routes).
+2. **Calibrate 6 Taste Dials after preview:** Read [`references/taste-dials.md`](./references/taste-dials.md) and invite plain-language tweaks (or include a small removable live slider drawer on standalone previews) across: **Layout Asymmetry**, **Data Density**, **Motion**, **Border Crispness**, **Corner Geometry**, and **Typographic Personality** (`1–10`).
+3. **Lock, clean up & roll out:** Save final values into `DESIGN.md` and `tokens.css`, delete any temporary preview file or slider drawer, then roll out across remaining screens.
 
 ---
 

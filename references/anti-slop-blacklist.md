@@ -28,7 +28,7 @@ When asking discovery questions or writing UI text, strip internal spec jargon a
 - Before: `"Quiet Ledger — Adaptive Dual-Mode (Anti-Digital Warmth): warm linen canvas, tonal stone surfaces, deep forest accent, terracotta reserved strictly for alerts"`
 - After: `"Warm paper look (light + dark): soft cream background, dark green main buttons, warm red for warnings"`
 
-- Before: `"Not just a budget tracker — an elevated financial command center that unlocks clarity across your workflow."`
+- Before: `"Not just a budget tracker — an elevated command center that unlocks clarity for your monthly income, category limits, and bills."`
 - After: `"Track monthly income, category limits, and bills in one place."`
 
 ---

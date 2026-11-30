@@ -4,10 +4,8 @@
 - **Trade / Surface:** Physical Place / Local Service · Brand & Booking Site
 - **Typical Products:** Cafes, bakeries, restaurants, medical/dental/veterinary clinics, boutique hotels, wellness studios, salons, local architecture/craft services.
 
-## Recommended Taste Dial Starting Ranges
-- **Design Variance:** `4–7` (inviting editorial photography paired with effortless practical info lookup)
-- **Motion Intensity:** `1–3` (gentle, calm transitions; zero flashy tech effects)
-- **Visual Density:** `2–5` (airy photography and typography, with scannable hours, location, and booking details)
+## Default 6 Taste Dials (Calibrate After Preview)
+`Layout 4–7` (inviting photography + effortless hours/booking) · `Density 2–5` (airy visuals, scannable practical info) · `Motion 1–3` (calm subtle transitions, zero WebGL) · `Borders 2–5` (warm tonal separation) · `Corners 3–7` (grounded to tactile) · `Typography 6–9` (warm editorial serif + readable sans)
 
 ## Named Starting Directions (Offer 2–3 During Discovery)
 1. **Anti-Digital Warmth:** Aged paper cream canvas (`60%`), warm stone/linen surfaces (`30%`), terracotta or burnt sienna booking CTA (`10%`), `Instrument Serif` + `DM Sans`.

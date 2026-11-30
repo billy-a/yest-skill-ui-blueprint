@@ -4,10 +4,8 @@
 - **Trade / Surface:** Software, Tech, or Product · Marketing / Conversion Site
 - **Typical Products:** Startup homepages, SaaS product launches, developer tool sites, waitlists, feature announcements.
 
-## Recommended Taste Dial Starting Ranges
-- **Design Variance:** `5–8` (purposeful asymmetry, editorial pacing, or crisp structural grid lines)
-- **Motion Intensity:** `3–6` (one-shot hero entrance, crisp hover states, optional progressive scroll reveals with static fallback)
-- **Visual Density:** `2–5` (generous breathing room around a single clear value proposition per section)
+## Default 6 Taste Dials (Calibrate After Preview)
+`Layout 5–8` (editorial / Bento rhythm) · `Density 2–5` (generous breathing room) · `Motion 3–6` (hero enter + crisp hovers) · `Borders 4–7` (structural hairlines) · `Corners 2–6` (sharp to refined) · `Typography 6–9` (strong `4:1` display hierarchy)
 
 ## Named Starting Directions (Offer 2–3 During Discovery)
 1. **Swiss Product Clarity:** `Inter` Display/Text or `Switzer` + `IBM Plex Mono` metadata, warm neutral 60-30-10 light palette, crisp structural hairlines, live HTML product fragments.

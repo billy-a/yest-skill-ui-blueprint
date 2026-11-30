@@ -4,10 +4,8 @@
 - **Trade / Surface:** Software / Consumer Utility · Mobile-First Web App / PWA
 - **Typical Products:** Expense trackers, habit/fitness logs, trip planners, calculators, quick note/bookmark utilities, personal toolboxes.
 
-## Recommended Taste Dial Starting Ranges
-- **Design Variance:** `2–5` (ergonomic consistency and instant muscle memory trump visual surprises)
-- **Motion Intensity:** `2–4` (fast `<160ms` tactile feedback on toggles, tab switches, and completion confirmations)
-- **Visual Density:** `5–7` (scannable cards and rows sized cleanly for thumb taps without crowding)
+## Default 6 Taste Dials (Calibrate After Preview)
+`Layout 2–5` (ergonomic consistency) · `Density 5–7` (scannable, `>= 44px` tap targets) · `Motion 2–4` (`<160ms` tactile feedback) · `Borders 3–6` (clean card framing) · `Corners 5–8` (friendly modern `8–14px`) · `Typography 2–5` (fast native sans or clean grotesk + `tabular-nums`)
 
 ## Named Starting Directions (Offer 2–3 During Discovery)
 1. **Zero-Latency Native Utility (Adaptive Dual-Mode):** System UI fonts (`SF Pro` / `Segoe UI` / OS sans) + `ui-monospace` numbers (`tabular-nums`), OLED-friendly dark mode + low-glare light mode.

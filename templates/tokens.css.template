@@ -6,9 +6,10 @@
    ========================================================================== */
 
 :root {
+  /* Use `light` or `dark` alone (and remove unused dark blocks below) for single-mode apps. */
   color-scheme: light dark;
 
-  /* Typography */
+  /* Typography (remove "Inter" for offline/zero-latency native system fonts) */
   --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-display: var(--font-sans);
   --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;

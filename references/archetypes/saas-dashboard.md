@@ -4,10 +4,8 @@
 - **Trade / Surface:** Software / Tech · Interactive Web Application
 - **Typical Products:** Analytics dashboards, billing portals, developer consoles, CRM/admin tools, internal ops apps.
 
-## Recommended Taste Dial Starting Ranges
-- **Design Variance:** `2–4` (predictable alignment and scannable structural rhythm beat novelty)
-- **Motion Intensity:** `1–3` (crisp `<180ms` hover, selection, and state-confirmation feedback; zero scroll choreography)
-- **Visual Density:** `6–9` (high information clarity with tight, purposeful spacing)
+## Default 6 Taste Dials (Calibrate After Preview)
+`Layout 2–4` (structured alignment) · `Density 6–9` (high-data scannable) · `Motion 1–3` (`<180ms` feedback) · `Borders 5–7` (crisp 1px frames) · `Corners 3–5` (`6–8px`) · `Typography 4–6` (grotesk + mono `tabular-nums`)
 
 ## Named Starting Directions (Offer 2–3 During Discovery)
 1. **Developer Precision (Adaptive Dual-Mode):** `Geist` + `Geist Mono` (`tabular-nums`), neutral slate surfaces, crisp 1px borders, electric cobalt or teal `10%` accent.
